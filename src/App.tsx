@@ -3,10 +3,9 @@ import axios from 'axios';
 import TodoList from './TodoList';
 import TodoForm from './TodoForm';
 import { Todo } from './types/todo';
+import API_BASE_URL from "./api";
 
 
-
-const API_BASE_URL = 'http://localhost:3000';
 
 const App: React.FC = () => {
   const [todos, setTodos] = useState<Todo[]>([]);
